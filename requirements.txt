@@ -6,7 +6,7 @@ OMIEData==0.2.0.0
 OMIEData==0.2.0.0
 pandas==2.2.2
 Pyomo==6.7.3
-Requests==2.32.3
+Requests==2.33.0
 scikit_learn==1.5.1
 scipy==1.14.0
 statsmodels==0.14.2
